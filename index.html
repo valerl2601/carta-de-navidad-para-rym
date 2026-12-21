@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Rym ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=DM+Serif+Display&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background"></div>
+  <audio id="music" src="musica/tu-cancion.mp3" loop></audio>
+  <button class="music-toggle" id="musicToggle" aria-label="Reproducir música">♫ Música</button>
+
+  <main class="shell">
+    <div class="progress" id="progress">01 / 03</div>
+
+    <section class="screen active" id="welcome">
+      <div class="paper cover">
+        <span class="eyebrow">Regalito de Navidad</span>
+        <div class="tiny-star">✳</div>
+        <p class="handwritten intro">Un pequeño detalle para</p>
+        <h1>Rym<span class="heart">♡</span></h1>
+        <p class="subtitle">un detalle hecho con mucho cariño</p>
+        <div class="cover-photo photo-frame">
+          <img src="fotos/foto-milo-1.jpg" alt="Foto de Milo J">
+          <span class="tape"></span>
+        </div>
+        <p class="handwritten note">hecho especialmente para ti</p>
+        <button class="primary" data-next="memories">Abrir cartica <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="memories">
+      <div class="section-heading">
+        <span class="eyebrow">Recuerdos que siempre atesorare</span>
+        <h2>Cosas que tal vez no siempre tenemos presente</h2>
+        <p>Un montón de pequeños momentos que merecen quedarse aquí.</p>
+      </div>
+
+      <div class="collage">
+        <figure class="polaroid tilt-left">
+          <img src="fotos/foto-milo-1.jpg" alt="Foto 1">
+          <figcaption></figcaption>
+        </figure>
+        <div class="quote-card quote-one">
+          <span>✳</span>
+          <p>Qué bonito fue coincidir contigo este año.</p>
+          <small>una nota para ti</small>
+        </div>
+       
+<figure class="polaroid tilt-right">
+  <img src="fotos/foto-1.jpg" alt="Foto 1">
+  <figcaption></figcaption>
+</figure>
+
+<div class="sticker sticker-star">✷</div>
+
+<figure class="polaroid tilt-right lower">
+  <img src="fotos/foto-4.jpg" alt="Foto 4">
+  <figcaption></figcaption>
+</figure>
+
+<div class="quote-card quote-two">
+  <p class="handwritten">gracias por tantos recuerdos bonitos ♡</p>
+</div>
+
+<figure class="polaroid tilt-left lower">
+  <img src="fotos/foto-2.png" alt="Foto 2">
+  <figcaption>Super wow</figcaption>
+</figure>
+
+<figure class="polaroid tilt-right extra">
+  <img src="fotos/foto-5.jpg" alt="Foto 5">
+  <figcaption></figcaption>
+</figure>
+
+<figure class="polaroid tilt-left extra">
+  <img src="fotos/foto-3.jpg" alt="Foto 3">
+  <figcaption></figcaption>
+</figure>
+
+
+      <div class="memory-footer">
+        <p class="handwritten">y todavía quedan muchos recuerdos por crear...</p>
+        <button class="primary" data-next="letter">Continuar <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="letter">
+      <article class="paper letter-paper">
+        <span class="eyebrow">Una pequeña carta para ti</span>
+        <h2>para Rym,</h2>
+        <div class="letter-copy">
+          <p>Quería hacerte algo diferente, no es tan comun decirles a nuestros amigos cuanto los queremos, pero aun asi en esta fecha hacerte sentir especial, porque te lo mereces</p>
+          <p>Gracias por las conversaciones, las risas, los momentos compartidos y por todas esas pequeñas cosas que, aunque parezcan simples, terminan significando muchísimo.</p>
+          <p>Agradezco muchisimo conocerte, porque me has ayudado mucho, y realmente este año hubiera sido muy diferente sin ti (esos mensajes a media noche intentandonos apoyar mutuamente jsjsjsjs) no olvides lo especial que eres para mi.</p>
+          <p>Nuestra amistad fue algo que nacio de la nada, todo por un juego, pero se volvio cada vez más especial. Te quiero mucho. Eres una persona increible que tiene un corazón gigante, asi que aunque la vida ponga obstaculos, se que podras resolverlo, y no solo, sino de la mano de todos tus amigos que te queremos muchisimo, ojala podamos tener esta amistad mucho tiempo másssss.</p>
+        </div>
+        <p class="handwritten signature">con mucho cariño,</p>
+        <p class="signature-name">Valery R. (Cenicienta) ♡</p>
+        <div class="end-decoration">✳ · ✦ · ✳</div>
+        <button class="secondary" data-back="memories">← Volver a los recuerdos</button>
+      </article>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
